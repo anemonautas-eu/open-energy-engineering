@@ -1,0 +1,8 @@
+# Reading guide
+
+- **UC3M OpenCourseWare** · [Fundamentos de Ingeniería Eléctrica, Tema 4](https://ocw.uc3m.es/pluginfile.php/5638/mod_page/content/22/FIE_Tema_4_espa_ol.pdf) (Spanish PDF). Review the phase relationships in three-phase generators before comparing line and phase measurements.
+- **TU Delft OpenCourseWare** · [Electrical Machines and Drives, lecture 9](https://ocw.tudelft.nl/wp-content/uploads/ET4117_Electrical_Machines_and_Drives_lecture9.pdf#page=9) (English PDF). Trace the transformer connections between generators and the transmission grid.
+- **Red Eléctrica (REE)** · [La operación del sistema eléctrico para Dummies](https://www.ree.es/es/publicaciones/actividades/la-operacion-del-sistema-electrico-para-dummies) (Spanish, 2014, [local PDF](../../resources/es/laoperaciondelsistemaelectricoparadummies.pdf)). Use for operational context in Spain. Check current rules separately.
+- **RTE** · [La fréquence électrique, un indicateur d’équilibre du réseau](https://www.rte-france.com/bases-electricite/systeme-electrique/frequence-electrique-indicateur-equilibre-reseau) (French). Connect frequency observations to supply and demand across a synchronous area.
+- **UCLouvain** · [Electrical power systems, LELEC2520](https://uclouvain.be/cours-2026-LELEC2520.html). Use the course outline to place network modelling and operation within the wider power systems curriculum.
+- **pandapower** · [Contingency analysis](https://pandapower.readthedocs.io/en/stable/contingency.html) (English, checked against 3.5.6). Review outage selection and output fields before comparing individual cases with reported extrema. The stable documentation can change independently of the lockfile.
