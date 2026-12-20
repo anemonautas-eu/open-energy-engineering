@@ -70,8 +70,8 @@ open-energy-engineering/
 ├── projects/
 ├── datasets/
 ├── glossary/
-├── references/
-└── website/
+├── resources/
+└── references/
 ```
 
 A module may contain technical notes, references, exercises and their solutions, source code, tests and reproducible experiments.
