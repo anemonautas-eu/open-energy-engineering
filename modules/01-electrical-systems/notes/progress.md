@@ -6,6 +6,7 @@ No attempts recorded. Next action is [diagnostic 1](../exercises/01-three-phase.
 
 | Date | Exercise and stage | Evidence of understanding | Open questions | Next action |
 | --- | --- | --- | --- | --- |
+| 2026-12-20 | Module preparation · terminology | [Spanish–English glossary](../../../glossary/01-electrical-systems.md) added. No skills assessed. | None recorded | Attempt [diagnostic 1](../exercises/01-three-phase.md). |
 
 ## Research record
 

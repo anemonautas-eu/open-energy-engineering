@@ -2,6 +2,8 @@
 
 **Draft · 24 hours** including diagnostics, revision and modelling. Start with [diagnostic 1](exercises/01-three-phase.md). Attempt each diagnostic before studying its block. Record questions in the [progress log](notes/progress.md) and consult the [reading guide](references.md) during review.
 
+[Spanish–English glossary · Glosario español–inglés](../../glossary/01-electrical-systems.md)
+
 | Block | Hours | Learning goal | Diagnostic |
 | --- | ---: | --- | --- |
 | AC circuits and complex numbers | 3 | Move between sinusoidal signals, RMS phasors and complex impedance. Explain phase and conjugation. | 1 above |
